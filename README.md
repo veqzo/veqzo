@@ -58,9 +58,9 @@ A growing stack of Dockerized services runs behind a self-configured reverse pro
 
 <div align="center">
 
-[![X](https://img.shields.io/badge/X-1a1a1a?style=for-the-badge&logo=x&logoColor=white)](https://x.com/DEIN_TWITTER_HANDLE)
-[![Join my Discord](https://img.shields.io/badge/Join%20my%20Discord-1a1a1a?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DEIN_DISCORD_INVITE)
-[![Email](https://img.shields.io/badge/Email-1a1a1a?style=for-the-badge&logo=protonmail&logoColor=white)](mailto:wagner-leo@pm.me)
+[![X](https://img.shields.io/badge/X-1a1a1a?style=for-the-badge&logo=x&logoColor=white)](https://x.com/veqz0_)
+[![Join my Discord](https://img.shields.io/badge/Join%20my%20Discord-1a1a1a?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/8WG8dYWdRJ)
+[![Email](https://img.shields.io/badge/Email-1a1a1a?style=for-the-badge&logo=protonmail&logoColor=white)](mailto:contact@veqzo.dev)
 [![veqzo.dev](https://img.shields.io/badge/veqzo.dev-1a1a1a?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://veqzo.dev)
 
 </div>
